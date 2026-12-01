@@ -1,0 +1,6 @@
+title: "How to Master Kubernetes: The Complete 2027 Roadmap"
+description: "How to master Kubernetes in 2027: a free staged roadmap from kubectl basics to production clusters, GitOps, operators and CKA/CKAD/CKS prep, with time estimates, labs, projects and verified links."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
